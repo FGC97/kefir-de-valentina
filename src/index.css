@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-primary font-sans antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent hover:bg-accent-hover text-white font-sans font-semibold
+           px-6 py-3 rounded-xl transition-all duration-200
+           shadow-md hover:shadow-lg active:scale-95 tracking-wide;
+  }
+
+  .btn-outline {
+    @apply border-2 border-accent text-accent hover:bg-accent hover:text-white
+           font-sans font-semibold px-6 py-3 rounded-xl transition-all duration-200
+           active:scale-95 tracking-wide;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-soft overflow-hidden
+           transition-transform duration-200 hover:-translate-y-1;
+  }
+
+  .input-field {
+    @apply w-full bg-primary/5 border border-border rounded-xl px-4 py-3
+           text-primary placeholder-primary/40 font-sans text-sm
+           focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent
+           transition-all duration-150;
+  }
+}
+
+/* Custom scrollbar for the modal */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #C0632A44;
+  border-radius: 2px;
+}
